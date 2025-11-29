@@ -1,4 +1,4 @@
-import "./Pricing.css";
+import "./pricing.css";
 
 export default function Pricing() {
   const plans = [
