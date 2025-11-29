@@ -1,0 +1,91 @@
+.pricing-page {
+  padding: 50px 20px;
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.pricing-header h1 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.pricing-header p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Pricing cards container */
+.price-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+/* Individual card */
+.price-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 300px;
+  cursor: pointer;
+}
+
+.price-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.price-card h2 {
+  font-size: 24px;
+  color: #4fa3ff;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Features list */
+.price-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.price-card ul li {
+  margin: 10px 0;
+  font-size: 15px;
+  color: #555;
+  position: relative;
+  padding-left: 20px;
+}
+
+.price-card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #4fa3ff;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .pricing-header h1 {
+    font-size: 28px;
+  }
+  .price-card {
+    padding: 25px 15px;
+  }
+}

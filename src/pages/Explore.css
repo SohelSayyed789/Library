@@ -1,0 +1,130 @@
+.explore-container {
+  padding: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* HERO AREA */
+.hero {
+  background: linear-gradient(to right, #4f46e5, #6d28d9);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  border-radius: 18px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.hero-title {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* SECTION */
+.section {
+  margin-bottom: 50px;
+}
+
+.section-heading {
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4f46e5;
+  margin-bottom: 10px;
+}
+
+.section-text {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+/* IMAGE GRID */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.image-grid img,
+.gallery-grid img {
+  width: 100%;
+  height: 240px;
+  border-radius: 14px;
+  object-fit: cover;
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.image-grid img:hover,
+.gallery-grid img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* FACILITY CARDS */
+.facility-grid {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.facility-card {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 18px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.facility-card:hover {
+  transform: translateY(-5px);
+  background: #ede9fe;
+}
+
+/* TIMING */
+.timing-box {
+  font-size: 20px;
+  text-align: center;
+  background: #eef2ff;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* ANIMATION */
+.fade-in {
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 32px;
+  }
+}

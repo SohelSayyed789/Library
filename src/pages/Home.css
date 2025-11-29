@@ -1,0 +1,165 @@
+/* HERO SECTION */
+.hero-section {
+  position: relative;
+  height: 85vh;
+  background: url("https://images.unsplash.com/photo-1519681393784-d120267933ba")
+    center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0 0 50px 50px;
+  overflow: hidden;
+}
+
+/* GRADIENT OVERLAY */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(0,0,0,0.8), rgba(79,70,229,0.6));
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+/* TEXT CONTENT */
+.hero-content {
+  text-align: center;
+  z-index: 2;
+  color: white;
+  padding: 20px;
+  animation: fadeDown 1.3s ease-out;
+}
+
+.hero-title {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.hero-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 18px;
+  background: linear-gradient(90deg, #4f46e5, #6d28d9);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: popIn 1.2s ease-in-out;
+}
+
+.hero-btn:hover {
+  transform: scale(1.07);
+  background: linear-gradient(90deg, #4338ca, #5b21b6);
+}
+
+/* WHY CHOOSE US */
+.home-container {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #4f46e5;
+}
+
+/* FEATURES GRID */
+.features-grid {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.feature-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  animation: fadeUp 1.1s ease-out;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.feature-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+/* CTA SECTION */
+.cta-section {
+  margin-top: 40px;
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #4f46e5, #6d28d9);
+  color: white;
+  border-radius: 30px 30px 0 0;
+}
+
+.cta-btn {
+  margin-top: 12px;
+  padding: 12px 30px;
+  background: white;
+  color: #4f46e5;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+.cta-btn:hover {
+  transform: scale(1.08);
+  background: #f1f1f1;
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeUp 1s ease forwards;
+}
+
+.zoom-in {
+  animation: zoomIn 1s ease;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 34px;
+  }
+  .hero-subtitle {
+    font-size: 15px;
+  }
+}

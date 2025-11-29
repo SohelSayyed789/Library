@@ -1,0 +1,21 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+}
+body {
+background: #f5f7fa;
+color: #333;
+}
+.container {
+width: 90%;
+max-width: 1200px;
+margin: auto;
+}
+.section-title {
+font-size: 32px;
+font-weight: 700;
+margin-bottom: 20px;
+text-align: center;
+}
